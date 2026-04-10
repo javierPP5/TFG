@@ -1,0 +1,113 @@
+.contenedorIconos {
+      display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.iconButton {
+    background: none;
+    border: none;
+    color: #FFFFFF; 
+    padding: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s ease-in-out;
+    text-decoration: none; 
+}
+
+.iconButton:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.active {
+    background-color: rgba(255, 255, 255, 0.2); 
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5); 
+}
+
+.nombre {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+/* Contenedor principal de los iconos en el nav */
+.contenedorIconos {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Botones de iconos (modo, idioma, usuario) */
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.iconButton:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor del icono de usuario para posicionar dropdown */
+.userContainer {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown que aparece al hacer click en el icono de usuario */
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: white;
+  border-radius: 8px;
+  padding: 10px;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Botón dentro del dropdown */
+.dropdownButton {
+  background: rgb(247, 18, 18);
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-size: 14px;
+  text-align: center;
+  color: #fdfdfd;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.dropdownButton:hover {
+  background-color: #b60d0d;
+}
+
+/* Opcional: hacer que el nav sea responsive */
+@media (max-width: 600px) {
+  .contenedorIconos {
+    gap: 10px;
+  }
+
+  .dropdown {
+    right: -10px;
+    min-width: 120px;
+  }
+
+  .dropdownButton {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+}
